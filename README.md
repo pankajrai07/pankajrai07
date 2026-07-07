@@ -68,15 +68,7 @@
 
 
 
----
 
-# 📊 GitHub Analytics
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=pankajrai07&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pankajrai07&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
@@ -91,11 +83,7 @@
 
 ---
 
-# 🏆 GitHub Trophies
 
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=pankajrai07&theme=algolia&no-frame=true&column=4"/>
 
 </p>
 
@@ -111,11 +99,7 @@
 
 ---
 
-# 🐍 Contribution Snake
 
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/pankajrai07/pankajrai07/output/github-contribution-grid-snake.svg"/>
 
 </p>
 
